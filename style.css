@@ -1,0 +1,88 @@
+:root {
+    /* HEFC Colour Palette */
+    --bs-primary: #002A38;
+    --bs-primary-rgb: 0, 42, 56;
+
+    --bs-secondary: #085e5e;
+    --bs-secondary-rgb: 8, 94, 81;
+
+    --bs-success: #D2DC62;
+    --bs-success-rgb: 210, 220, 98;
+
+    --bs-info: #B2D9DE;
+    --bs-info-rgb: 178, 217, 222;
+
+    --hefc-orange: #EE583F;
+    --hefc-orange-rgb: 238, 88, 63;
+}
+
+/* HEFC Buttons */
+.btn-primary {
+    --bs-btn-bg: var(--bs-primary);
+    --bs-btn-border-color: var(--bs-primary);
+    --bs-btn-hover-bg: var(--bs-secondary);
+    --bs-btn-hover-border-color: var(--bs-secondary);
+    --bs-btn-color: #ffffff;
+    --bs-btn-hover-color: #ffffff;
+}
+
+.btn-success {
+    --bs-btn-bg: var(--bs-success);
+    --bs-btn-border-color: var(--bs-success);
+    --bs-btn-hover-bg: var(--bs-secondary);
+    --bs-btn-hover-border-color: var(--bs-secondary);
+    --bs-btn-hover-border-color: #085E51;
+    --bs-btn-hover-color: #ffffff;
+}
+
+/* HEFC Section Colours */
+.bg-hefc-primary {
+    background-color: var(--bs-primary);
+    color: white;
+}
+
+.faq-section {
+    background-color: var(--bs-info);
+}
+
+
+.bg-hefc-lime {
+    background-color: var(--bs-success);
+    color: var(--bs-primary);
+}
+
+.bg-hefc-green {
+    background-color: #085E51;
+    color: white;
+}
+
+.hero-banner img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    opacity: 0.5;
+}
+
+.navbar .nav-link {
+    color: #ffffff;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: var(--bs-success);
+}
+
+.hero-banner img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+.hefc-blue {
+    background-color: var(--bs-info);
+}
+
+.hero-donation {
+    background-color: var(--hefc-orange);
+    border-color: var(--hefc-orange);
+    color: #ffffff;
+}
